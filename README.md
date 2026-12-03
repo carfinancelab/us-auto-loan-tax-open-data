@@ -1,7 +1,10 @@
 # U.S. Auto Loan Interest Tax Deduction (IRS Schedule 1-A) & 50-State Car Sales Tax Benchmark — 2026
 
+[![DOI](https://zenodo.org/badge/github/1481856701.svg)](https://doi.org/10.5281/zenodo.24774295)
+
 Open, machine-readable dataset covering **50 popular 2026 U.S. vehicles** (final-assembly status, U.S. assembly plants, VIN WMI/plant codes, and estimated Year-1 Schedule 1-A interest tax savings) and **all 51 U.S. jurisdictions** (50 states + Washington, D.C. auto sales tax rates, trade-in tax credit rules, and Section 179 heavy-SUV limits).
 
+- **DOI (Zenodo Archive)**: [10.5281/zenodo.24774295](https://doi.org/10.5281/zenodo.24774295)
 - **Interactive Deduction Calculator & Live NHTSA VIN Checker**: [https://carfinancelab.com/](https://carfinancelab.com/)
 - **Open Data Hub & Methodology**: [https://carfinancelab.com/open-data/](https://carfinancelab.com/open-data/)
 - **50-State Sales Tax & Trade-In Matrix**: [https://carfinancelab.com/sales-tax/](https://carfinancelab.com/sales-tax/)

@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "U.S. Auto Loan Interest Deduction (Schedule 1-A) & 50-State Car Sales Tax Benchmark Dataset (2026)"
-version: "2026.1"
+version: "2026.1.1"
+doi: "10.5281/zenodo.24774295"
 date-released: "2026-12-03"
 license: CC-BY-4.0
 url: "https://carfinancelab.com/open-data/"
